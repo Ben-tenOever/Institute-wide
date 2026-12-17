@@ -244,7 +244,7 @@ window.__FACULTY_DATA__ = {
         "Inflammation & immunometabolism (Rodriguez)",
         "Multi‑omics integration (Schluter/Shenhav)",
         "Host–pathogen interactions (Weiser/Ratner)",
-        "Signal‑dependent transcription during infection (tenOever/Stapleford)"
+        "Signal‑dependent transcription during infection (tenOever)"
       ],
       "model_systems": [
         "Model systems: Prostate cancer cell lines, prostate organoids, primary immune cells, fibroblast–macrophage co-cultures, and genetically engineered mice (LXRα S196A, GR mutants, Ldlr−/−).",
@@ -679,7 +679,7 @@ window.__FACULTY_DATA__ = {
       ],
       "complementary_areas": [
         "Immune profiling (Duerr/Herati)",
-        "Viral infection models (Stapleford/Landau)",
+        "Viral infection models (Landau)",
         "Therapeutics (Schneider)"
       ],
       "model_systems": [
@@ -858,7 +858,6 @@ window.__FACULTY_DATA__ = {
       ],
       "complementary_areas": [
         "Immune response characterization (Khanna)",
-        "Vector biology (Stapleford)",
         "Bioinformatics (Pironti)",
         "Biomarker discovery (Duerr)",
         "Stress Responses (Andrew Darwin, Heran Darwin, Belasco, Mohr)"
@@ -1104,81 +1103,6 @@ window.__FACULTY_DATA__ = {
     },
     {
       "source": "microbiology_site",
-      "faculty_id": "micro_kenneth_a_stapleford",
-      "name": "Kenneth A. Stapleford, PhD",
-      "name_canonical": "Kenneth A. Stapleford",
-      "title": "",
-      "affiliations": [
-        "Microbiology"
-      ],
-      "affiliations_raw": "Microbiology",
-      "affiliations_unmapped": [],
-      "tracks": [
-        "Drivers of Microbial Pathogenesis",
-        "Vector-borne Diseases",
-        "Virology"
-      ],
-      "specialty_areas": "Virology / Arbovirology / Viral Evolution",
-      "lab_synopsis": "The Stapleford Lab investigates the mechanisms of arbovirus infection, replication, and pathogenesis, using viral evolution as a tool to identify determinants of virulence and transmission. By integrating viral genomics, molecular virology, and host–pathogen interaction models, the lab defines how RNA viruses such as chikungunya, dengue, and Zika adapt across mosquito and mammalian hosts. Their work revealed that chikungunya virus (CHIKV) evolves within hosts to alter glycoprotein conformation and receptor engagement, influencing tissue tropism and persistence. They identified MAVS-dependent antiviral signaling as a key barrier preventing chronic cardiac infection, and demonstrated that viral mutations modulate innate immune sensing, replication fidelity, and vector competence. Current efforts focus on linking genetic signatures of viral adaptation to disease outcomes, guiding the development of vaccines and antivirals that account for viral evolution and host variability.",
-      "research_keywords": [
-        "Mechanisms of arbovirus infection, replication, and pathogenesis.",
-        "Viral evolution as a tool to identify determinants of virulence and transmission.",
-        "Adaptation of chikungunya, dengue, and Zika viruses to mosquito and mammalian hosts.",
-        "Cross-species transmission and emergence of novel arboviral variants.",
-        "Molecular mechanisms governing viral receptor usage, immune evasion, and replication fidelity.",
-        "Host innate immune pathways (e.g., MAVS signaling) that restrict arboviral persistence."
-      ],
-      "experimental_capabilities": [
-        "Plaque assays; RNA extraction and viral load quantification; Viral genome sequencing and phylogenetic analysis; Virus growth kinetics and replication assays; Mouse and mosquito infection models; Infectivity and transmission assays; Reverse genetics and viral mutagenesis; Immunofluorescence and confocal microscopy; Molecular cloning and transfection; Flow cytometry for host immune response profiling; Bioinformatics for viral evolution and population analysis."
-      ],
-      "complementary_areas": [
-        "Immunity to arboviruses (Khanna)",
-        "Translational infection models (Ortigoza)"
-      ],
-      "model_systems": [
-        "Model systems: Mouse and mosquito infection models; Cell culture systems for arbovirus replication and evolution; Reverse genetics platforms for chikungunya, dengue, and Zika viruses.",
-        "Focus areas: Arbovirus replication and transmission; Pathogenesis in mosquito and mammalian hosts; Viral evolution and adaptation across species; Mechanisms of host restriction and immune evasion.",
-        "Disease relevance: Understanding how evolutionary changes in arboviruses alter virulence, tissue tropism, and transmissibility to inform vaccine and antiviral development."
-      ],
-      "example_grant_directions": [
-        "Systems and data-driven biology (multi-omics / single-cell initiatives; collaborative U01/U19 mechanisms)."
-      ],
-      "focus_groups": [],
-      "publications": [
-        {
-          "file": "/Users/tenoeb01/Desktop/Galaxy Files/pubs_inbox/Microbiology/Stapleford, Kenny/1-s2.0-S2211124719307880-main_anonymous.pdf",
-          "title": null,
-          "year": null,
-          "doi": null
-        },
-        {
-          "file": "/Users/tenoeb01/Desktop/Galaxy Files/pubs_inbox/Microbiology/Stapleford, Kenny/journal.pntd.0012534_anonymous.pdf",
-          "title": null,
-          "year": null,
-          "doi": null
-        },
-        {
-          "file": "/Users/tenoeb01/Desktop/Galaxy Files/pubs_inbox/Microbiology/Stapleford, Kenny/journal.ppat.1011972 (1)_anonymous.pdf",
-          "title": null,
-          "year": null,
-          "doi": null
-        },
-        {
-          "file": "/Users/tenoeb01/Desktop/Galaxy Files/pubs_inbox/Microbiology/Stapleford, Kenny/s41467-023-40047-w (1)_anonymous.pdf",
-          "title": null,
-          "year": null,
-          "doi": null
-        },
-        {
-          "file": "/Users/tenoeb01/Desktop/Galaxy Files/pubs_inbox/Microbiology/Stapleford, Kenny/thannickal-et-al-2024-changes-in-the-chikungu_anonymous.pdf",
-          "title": null,
-          "year": null,
-          "doi": null
-        }
-      ]
-    },
-    {
-      "source": "microbiology_site",
       "faculty_id": "micro_benjamin_tenoever",
       "name": "Benjamin tenOever, PhD",
       "name_canonical": "Benjamin tenOever",
@@ -1211,7 +1135,6 @@ window.__FACULTY_DATA__ = {
       ],
       "complementary_areas": [
         "HIV & restriction factors (Landau)",
-        "Arboviruses (Stapleford)",
         "Pediatric virology (Ratner)",
         "Airway co‑infections (Weiser)",
         "Multi‑omics integration (Schluter/Shenhav)"
@@ -1267,7 +1190,7 @@ window.__FACULTY_DATA__ = {
       "name_canonical": "Jeffrey N. Weiser",
       "title": "",
       "affiliations": [
-        "Institute for Systems Genetics (ISG)"
+        "Microbiology"
       ],
       "affiliations_raw": "Microbiology",
       "affiliations_unmapped": [],
