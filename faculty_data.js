@@ -209,6 +209,53 @@ window.__FACULTY_DATA__ = {
       ]
     },
     {
+      "source": "intake_form",
+      "faculty_id": "intake_j_maximilian_fels",
+      "name": "J. Maximilian Fels, PhD",
+      "name_canonical": "J. Maximilian Fels",
+      "title": "",
+      "affiliations": [
+        "Microbiology"
+      ],
+      "affiliations_raw": "Microbiology",
+      "affiliations_unmapped": [],
+      "tracks": [
+        "Virology",
+        "Drivers of Microbial Pathogenesis",
+        "Immunology"
+      ],
+      "specialty_areas": "Virology / Translational Control / Structural Biology",
+      "lab_synopsis": "The Fels Lab studies how viruses reprogram core cellular processes, with an emphasis on protein synthesis. As viruses lack ribosomes, viral translation relies on co-opting host machinery. This dependency is a major driver of virus-host conflict and provides a source of insights into viral replication strategies, host defenses, and non-canonical modes of protein synthesis. Using cryo-EM, mass spectrometry, and ribosome profiling, the lab is generating a structural and functional atlas of how human pathogens remodel host ribosomes. In parallel, the lab uses giant DNA viruses infecting amoebae as a model system of virus-host interactions. By encoding functions long thought restricted to cellular life, such as translation factors, giant DNA viruses serve to expand our view of viral replication strategies. Finally, the lab is identifying antiviral mechanisms in amoebae. The unique evolutionary niche of amoebae and other protists provides a rich source of immune strategies which can then be traced across the tree of life using structural phylogenetics.",
+      "research_keywords": [
+        "Viral remodeling of ribosome composition and structure.",
+        "Mechanisms of viral translation regulation.",
+        "Use of non-canonical mRNA cap structures.",
+        "Influence of viral antagonism on the evolution of ribosome function.",
+        "Viral homologs of translation factors and aminoacyl-tRNA synthetases.",
+        "Conserved antiviral immune pathways."
+      ],
+      "experimental_capabilities": [
+        "Cryo-electron microscopy; X-ray crystallography; ribosome profiling; RNA-seq; polysome profiling; in vitro translation; mass spectrometry; viral genetics; mimivirus genetic engineering; knockout and viral protein library screening; recombinant protein expression and purification; differential scanning fluorimetry; viral pseudotype entry assays; viral genome sequencing; protein structure prediction; deep homology searches; structural phylogenetics."
+      ],
+      "complementary_areas": [
+        "Viral control of translation and ribosome biology (Wilson/Mohr)",
+        "Translation control mechanisms (Schneider)",
+        "Innate antiviral immunity (tenOever)",
+        "Cryo-EM and membrane protein structure (Lee)"
+      ],
+      "model_systems": [
+        "Model systems: Human cells; vaccinia virus and vesicular stomatitis virus; recombinant viral protein panels from human pathogens; giant DNA viruses; Acanthamoeba castellanii.",
+        "Focus areas: Virus-ribosome interactions; viral translation; ribosome structures; antiviral immunity.",
+        "Disease relevance: Defining how human pathogens, including poxviruses, herpesviruses, filoviruses, nairoviruses and coronaviruses, exploit protein synthesis, with the aim of revealing new antiviral vulnerabilities. Discovery of innate immune mechanisms that inform our understanding of human immunity."
+      ],
+      "example_grant_directions": [
+        "Structure-guided design of vaccines, biologics, or small molecules (NIGMS/NIAID structural biology R01s).",
+        "Systems and data-driven biology (multi-omics / single-cell initiatives; collaborative U01/U19 mechanisms)."
+      ],
+      "focus_groups": [],
+      "publications": []
+    },
+    {
       "source": "microbiology_site",
       "faculty_id": "micro_michael_j_garabedian",
       "name": "Michael J. Garabedian, PhD",
